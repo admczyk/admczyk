@@ -1,8 +1,8 @@
 <h1 align="center"> Hii 🦈 </h1>
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=admczyk&theme=ocean_dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" width="300"/>
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=admczyk&theme=ocean_dark&hide_border=true" width="420"/></a>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=admczyk&theme=date_night&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" width="300"/>
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=admczyk&theme=date_night&hide_border=true" width="420"/></a>
 </div>
 
 --- 
