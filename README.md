@@ -1,4 +1,4 @@
-<h1 align="center"> Hii 🦈 </h1>
+<h1 align="center"> Hii 🐾 </h1>
 
 <div align="center">
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=admczyk&theme=date_night&hide_border=true&include_all_commits=true&count_private=true&layout=compact&hide=jupyter%20notebook" alt="Top Languages" width="355"/>
